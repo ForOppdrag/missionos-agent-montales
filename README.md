@@ -64,6 +64,14 @@ interface MontalesOutput {
 
 ---
 
+## Repository scope
+
+This public repository documents an agent interface in the MissionOS ecosystem. The proprietary implementation and platform runtime are not distributed here. API examples describe the platform contract, not a standalone hosted service or a verified performance benchmark.
+
+Health signals and draft reports are advisory. Validate them against actual project evidence and feedback before making operational decisions.
+
+Related documentation: [Oppdrag.tech GitHub profile](https://github.com/ForOppdrag) · [Company website](https://oppdrag.tech/).
+
 ## License
 
 `UNLICENSED` — Implementation is proprietary to [Oppdrag](https://oppdrag.tech).  
